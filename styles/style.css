@@ -138,12 +138,24 @@ a {
   display: block;
 }
 
-.aligned-text_left::after,
-.aligned-text_center::after,
-.aligned-text_right::after {
+.aligned-text_left {
+  text-align: left;
+}
+
+.aligned-text_center {
+  text-align: center;
+  padding-left: 0;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.aligned-text::after {
   content: "";
   margin-right: -30px;
-}
+} 
+
 .cover__description {
   display: flex;
   justify-content: space-between;
@@ -230,6 +242,8 @@ a {
 }
 
 .card__title {
+  position: realative;
+  z-index: 1;
   font-size: 22px;
   font-weight: 700;
   line-height: 1.2;
@@ -238,6 +252,8 @@ a {
 }
 
 .card__text {
+  position: realative;
+  z-index: 1;
   font-size: 20px;
   line-height: 1.2;
 }
