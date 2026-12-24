@@ -20,14 +20,13 @@ a {
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
-  align-items: start;
+  align-items: center;
   height: 293px;
   padding: 0 50px;
 }
 
 .header__menu {
   justify-self: start;
-  padding-top: 133px;
 }
 
 .header__links-list {
@@ -73,7 +72,6 @@ a {
   display: block;
   width: 148px;
   height: 105px;
-  margin-top: 92px;
 }
 
 .header__logo-image {
@@ -85,7 +83,6 @@ a {
 .header__address {
   justify-self: end;
   max-width: 240px;
-  padding-top: 95px;
 }
 
 /* ===== Адрес ===== */
@@ -157,6 +154,10 @@ a {
   text-align: right;
 }
 
+.no-letter-spacing {
+  letter-spacing: 0;
+}
+
 .cover__description {
   display: flex;
   justify-content: space-between;
@@ -187,7 +188,7 @@ a {
 
 /* ===== Лоты ===== */
 .lots {
-  padding: 180px 24px 0;
+  padding: 0 24px;
 }
 
 .lots__heading {
@@ -277,7 +278,6 @@ a {
 .about__logo {
   width: 240px;
   height: 240px;
-  margin-top: 35px;
   border-radius: 50%;
   background-color: #000;
   display: flex;
@@ -291,7 +291,6 @@ a {
 }
 
 .about__title {
-  margin-top: 3px;
   font-size: 40px;
   font-weight: 700;
   line-height: 1;
@@ -312,7 +311,7 @@ a {
   display: grid;
   grid-template-columns: 1fr 240px 1fr;
   align-items: start;
-  padding: 120px 50px 0;
+  padding: 0 50px;
   height: 180px;
 }
 
