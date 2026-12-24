@@ -1,5 +1,7 @@
 /* ===== Общие ===== */
 body {
+  width: 1100px;
+  margin: 0 auto;
   font-family: Raleway, sans-serif;
   color: #000;
   background-color: #fff;
@@ -18,15 +20,15 @@ a {
 
 /* ===== Шапка ===== */
 .header {
-  display: grid;
-  grid-template-columns: 1fr min-content 1fr;
-  align-items: center;
+  position: relative;
   height: 293px;
   padding: 0 50px;
 }
 
 .header__menu {
-  justify-self: start;
+  position: absolute;
+  top: 133px;
+  left: 50px;
 }
 
 .header__links-list {
@@ -69,6 +71,9 @@ a {
 }
 
 .header__logo {
+  position: absolute;
+  top: 92px;
+  left: 478px;
   display: block;
   width: 148px;
   height: 105px;
@@ -81,7 +86,9 @@ a {
 }
 
 .header__address {
-  justify-self: end;
+  position: absolute;
+  top: 95px;
+  left: 810px;
   max-width: 240px;
 }
 
@@ -188,6 +195,9 @@ a {
 
 /* ===== Лоты ===== */
 .lots {
+  position: relative;
+  height: 723px;
+  margin-top: 180px;
   padding: 0 24px;
 }
 
@@ -269,15 +279,19 @@ a {
 
 /* ===== Об аукционе ===== */
 .about {
+  position: relative;
+  height: 595px;
+  margin-top: 120px;
+  padding: 0 47px;
   display: grid;
   grid-template-columns: 240px 693px;
   gap: 72px;
-  padding: 120px 47px 0;
 }
 
 .about__logo {
   width: 240px;
   height: 240px;
+  margin-top: 35px;
   border-radius: 50%;
   background-color: #000;
   display: flex;
@@ -291,6 +305,7 @@ a {
 }
 
 .about__title {
+  margin-top: 3px;
   font-size: 40px;
   font-weight: 700;
   line-height: 1;
@@ -308,11 +323,13 @@ a {
 
 /* ===== Подвал ===== */
 .footer {
+  position: relative;
+  height: 180px;
+  margin-top: 180px;
+  padding: 0 50px;
   display: grid;
   grid-template-columns: 1fr 240px 1fr;
   align-items: start;
-  padding: 0 50px;
-  height: 180px;
 }
 
 .footer__address {
